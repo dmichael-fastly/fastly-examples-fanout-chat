@@ -1,0 +1,15 @@
+{
+  "name": "fanout-chat",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "fastly compute serve --experimental-enable-pushpin",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fastly/js-compute": "^3.16.0"
+  },
+  "devDependencies": {
+    "vitest": "^1.6.0"
+  }
+}

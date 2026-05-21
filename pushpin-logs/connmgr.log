@@ -1,0 +1,1028 @@
+[DEBUG] 2026-05-20 16:57:00.165 [pushpin::connmgr] starting...
+[DEBUG] 2026-05-20 16:57:00.166 [pushpin::connmgr] zhttp client bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-out ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-out-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-in
+[DEBUG] 2026-05-20 16:57:00.166 [pushpin::connmgr::zhttpsocket] manager thread start
+[DEBUG] 2026-05-20 16:57:00.167 [pushpin::core::executor] spawning future with size 7408
+[DEBUG] 2026-05-20 16:57:00.167 [pushpin::connmgr::zhttpsocket] applying stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-out] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-out-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-in]
+[INFO] 2026-05-20 16:57:00.169 listening on 0.0.0.0:7677
+[DEBUG] 2026-05-20 16:57:00.169 [pushpin::connmgr::server] server-worker 0: starting
+[DEBUG] 2026-05-20 16:57:00.170 [pushpin::core::executor] spawning future with size 1664
+[DEBUG] 2026-05-20 16:57:00.170 [pushpin::connmgr::server] server-worker 0: allocating buffers
+[DEBUG] 2026-05-20 16:57:00.170 [pushpin::connmgr::zhttpsocket] adding req handle: filter=[0-]
+[DEBUG] 2026-05-20 16:57:00.170 [pushpin::connmgr::zhttpsocket] adding stream handle: filter=[0-]
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::core::executor] spawning future with size 1152
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::core::executor] spawning future with size 1800
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::connmgr::server] server-worker 0: started
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::connmgr::server] server-worker 1: starting
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::connmgr::server] server-worker 0: task started: req_accept
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::connmgr::server] server-worker 0: task started: stream_accept
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::connmgr::server] server-worker 0: task started: req_handle
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::connmgr::server] server-worker 0: task started: stream_handle
+[DEBUG] 2026-05-20 16:57:00.175 [pushpin::connmgr::server] server-worker 0: task started: keep_alives
+[DEBUG] 2026-05-20 16:57:00.177 [pushpin::core::executor] spawning future with size 1664
+[DEBUG] 2026-05-20 16:57:00.177 [pushpin::connmgr::server] server-worker 1: allocating buffers
+[DEBUG] 2026-05-20 16:57:00.178 [pushpin::connmgr::zhttpsocket] adding req handle: filter=[1-]
+[DEBUG] 2026-05-20 16:57:00.178 [pushpin::connmgr::zhttpsocket] adding stream handle: filter=[1-]
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::core::executor] spawning future with size 1152
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::core::executor] spawning future with size 1800
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::connmgr::server] server-worker 1: started
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::connmgr::server] server-worker 1: task started: req_accept
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::connmgr::server] server-worker 1: task started: stream_accept
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::connmgr::server] server-worker 1: task started: req_handle
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::connmgr::server] server-worker 1: task started: stream_handle
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::connmgr::server] server-worker 1: task started: keep_alives
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::core::executor] spawning future with size 376
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::connmgr::zhttpsocket] server manager thread start
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::core::executor] spawning future with size 7528
+[DEBUG] 2026-05-20 16:57:00.181 [pushpin::core::executor] spawning future with size 376
+[DEBUG] 2026-05-20 16:57:00.183 [pushpin::connmgr::client] default policy: block outgoing connections to [127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16, ::1/128, fc00::/7, fe80::/10]
+[DEBUG] 2026-05-20 16:57:00.183 [pushpin::connmgr::client] client worker 0: starting
+[DEBUG] 2026-05-20 16:57:00.184 [pushpin::core::executor] spawning future with size 1400
+[DEBUG] 2026-05-20 16:57:00.184 [pushpin::connmgr::client] client-worker 0: allocating buffers
+[DEBUG] 2026-05-20 16:57:00.185 [pushpin::connmgr::zhttpsocket] adding server req handle
+[DEBUG] 2026-05-20 16:57:00.185 [pushpin::core::executor] spawning future with size 1120
+[DEBUG] 2026-05-20 16:57:00.185 [pushpin::core::executor] spawning future with size 1760
+[DEBUG] 2026-05-20 16:57:00.185 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 16:57:00.185 [pushpin::connmgr::client] client-worker 0: started
+[DEBUG] 2026-05-20 16:57:00.185 [pushpin::connmgr::client] client-worker 0: task started: req_handle
+[DEBUG] 2026-05-20 16:57:00.185 [pushpin::connmgr::zhttpsocket] adding server stream handle
+[DEBUG] 2026-05-20 16:57:00.185 [pushpin::connmgr::client] client worker 1: starting
+[DEBUG] 2026-05-20 16:57:00.186 [pushpin::core::executor] spawning future with size 1400
+[DEBUG] 2026-05-20 16:57:00.186 [pushpin::connmgr::client] client-worker 1: allocating buffers
+[DEBUG] 2026-05-20 16:57:00.186 [pushpin::connmgr::zhttpsocket] adding server req handle
+[DEBUG] 2026-05-20 16:57:00.187 [pushpin::connmgr::zhttpsocket] adding server stream handle
+[DEBUG] 2026-05-20 16:57:00.186 [pushpin::core::executor] spawning future with size 1120
+[DEBUG] 2026-05-20 16:57:00.187 [pushpin::core::executor] spawning future with size 1760
+[DEBUG] 2026-05-20 16:57:00.187 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 16:57:00.187 [pushpin::connmgr::client] client-worker 1: started
+[DEBUG] 2026-05-20 16:57:00.187 [pushpin::connmgr::client] client-worker 1: task started: req_handle
+[DEBUG] 2026-05-20 16:57:00.187 [pushpin::connmgr] zhttp server bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-client-in ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-client-in-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-client-out
+[DEBUG] 2026-05-20 16:57:00.187 [pushpin::connmgr::zhttpsocket] applying server stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-client-in] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-client-in-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-cb61a454/connmgr-client-out]
+[DEBUG] 2026-05-20 16:57:00.188 [pushpin::connmgr::client] client-worker 0: task started: stream_handle
+[DEBUG] 2026-05-20 16:57:00.188 [pushpin::connmgr::client] client-worker 0: task started: keep_alives
+[INFO] 2026-05-20 16:57:00.188 started
+[DEBUG] 2026-05-20 16:57:00.190 [pushpin::connmgr::client] client-worker 1: task started: stream_handle
+[DEBUG] 2026-05-20 16:57:00.190 [pushpin::connmgr::client] client-worker 1: task started: keep_alives
+[DEBUG] 2026-05-20 16:57:08.066 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:55210
+[DEBUG] 2026-05-20 16:57:08.066 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 16:57:08.066 [pushpin::connmgr::server] server-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 16:57:08.066 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 16:57:08.066 [pushpin::connmgr::server] server-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 16:57:08.066 [pushpin::connmgr::connection] server-conn 0-0-0: assigning id
+[DEBUG] 2026-05-20 16:57:08.066 [pushpin::connmgr::connection] server-conn 0-0-0: request: GET http://127.0.0.1:7677/stream?channel=esports-1
+[DEBUG] 2026-05-20 16:57:08.067 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:08.067 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 16:57:08.067 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:08.067 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: (data)
+[DEBUG] 2026-05-20 16:57:08.067 [pushpin::connmgr::connection] server-conn 0-0-1: assigning id
+[DEBUG] 2026-05-20 16:57:08.067 [pushpin::connmgr::connection] server-conn 0-0-1: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 16:57:08.067 [pushpin::connmgr::server] server-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:55280
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::server] server-worker 1: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::server] server-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::connection] server-conn 1-0-0: assigning id
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::connection] server-conn 1-0-0: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:11.823 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: (data)
+[DEBUG] 2026-05-20 16:57:11.824 [pushpin::connmgr::connection] server-conn 1-0-1: assigning id
+[DEBUG] 2026-05-20 16:57:11.824 [pushpin::connmgr::connection] server-conn 1-0-1: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 16:57:11.824 [pushpin::connmgr::server] server-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 16:57:15.010 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:55343
+[DEBUG] 2026-05-20 16:57:15.010 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 16:57:15.011 [pushpin::connmgr::server] server-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 16:57:15.011 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 16:57:15.011 [pushpin::connmgr::server] server-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 16:57:15.011 [pushpin::connmgr::connection] server-conn 0-0-2: assigning id
+[DEBUG] 2026-05-20 16:57:15.011 [pushpin::connmgr::connection] server-conn 0-0-2: request: GET http://localhost:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 16:57:15.011 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:15.011 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::connmgr::client] client-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::connmgr::client] client-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::connmgr::connection] client-conn 0-0-167121da-f9cc-4111-8698-1c79f0ce972f: request: GET http://localhost:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::connmgr::connection] client-conn 0-0-167121da-f9cc-4111-8698-1c79f0ce972f: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::connmgr::connection] client-conn 0-0-167121da-f9cc-4111-8698-1c79f0ce972f: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::connmgr::connection] client-conn 0-0-167121da-f9cc-4111-8698-1c79f0ce972f: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:15.013 [pushpin::connmgr::connection] client-conn 0-0-167121da-f9cc-4111-8698-1c79f0ce972f: handle packet: keep-alive
+[DEBUG] 2026-05-20 16:57:15.014 [pushpin::connmgr::connection] client-conn 0-0-167121da-f9cc-4111-8698-1c79f0ce972f: response: 200 OK
+[DEBUG] 2026-05-20 16:57:15.014 [pushpin::connmgr::connection] client-conn 0-0-167121da-f9cc-4111-8698-1c79f0ce972f: leaving connection intact
+[DEBUG] 2026-05-20 16:57:15.015 [pushpin::connmgr::connection] client-conn 0-0-167121da-f9cc-4111-8698-1c79f0ce972f: finished
+[DEBUG] 2026-05-20 16:57:15.015 [pushpin::connmgr::client] client-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 16:57:15.015 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:15.016 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: handoff-start
+[DEBUG] 2026-05-20 16:57:15.017 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:15.017 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 16:57:15.017 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:15.017 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: (data)
+[DEBUG] 2026-05-20 16:57:45.280 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 16:57:45.281 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:45.281 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 16:57:46.284 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:57:46.284 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 16:58:10.394 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for localhost
+[DEBUG] 2026-05-20 16:58:30.273 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 16:58:31.319 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:58:31.319 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 16:59:15.276 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 16:59:16.360 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 16:59:16.360 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:00:00.281 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:00:01.377 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:00:01.377 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:00:45.279 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:00:46.403 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:00:46.403 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:01:30.282 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:01:31.485 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:01:31.485 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:02:15.283 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:02:16.526 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:02:16.526 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:03:00.283 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:03:01.558 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:03:01.558 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:03:45.285 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:03:46.600 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:03:46.600 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:04:30.283 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:04:31.630 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:04:31.630 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:04:48.437 [pushpin::connmgr::connection] server-conn 0-0-2: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:04:48.437 [pushpin::connmgr::server] server-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:05:19.158 [pushpin::connmgr] starting...
+[DEBUG] 2026-05-20 17:05:19.159 [pushpin::connmgr] zhttp client bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-out ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-out-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-in
+[DEBUG] 2026-05-20 17:05:19.159 [pushpin::connmgr::zhttpsocket] manager thread start
+[DEBUG] 2026-05-20 17:05:19.160 [pushpin::core::executor] spawning future with size 7408
+[DEBUG] 2026-05-20 17:05:19.160 [pushpin::connmgr::zhttpsocket] applying stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-out] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-out-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-in]
+[INFO] 2026-05-20 17:05:19.161 listening on 0.0.0.0:7677
+[DEBUG] 2026-05-20 17:05:19.161 [pushpin::connmgr::server] server-worker 0: starting
+[DEBUG] 2026-05-20 17:05:19.162 [pushpin::core::executor] spawning future with size 1664
+[DEBUG] 2026-05-20 17:05:19.162 [pushpin::connmgr::server] server-worker 0: allocating buffers
+[DEBUG] 2026-05-20 17:05:19.162 [pushpin::connmgr::zhttpsocket] adding req handle: filter=[0-]
+[DEBUG] 2026-05-20 17:05:19.163 [pushpin::connmgr::zhttpsocket] adding stream handle: filter=[0-]
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::core::executor] spawning future with size 1152
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::core::executor] spawning future with size 1800
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::connmgr::server] server-worker 0: started
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::connmgr::server] server-worker 1: starting
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::connmgr::server] server-worker 0: task started: req_accept
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::connmgr::server] server-worker 0: task started: stream_accept
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::connmgr::server] server-worker 0: task started: req_handle
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::connmgr::server] server-worker 0: task started: stream_handle
+[DEBUG] 2026-05-20 17:05:19.165 [pushpin::connmgr::server] server-worker 0: task started: keep_alives
+[DEBUG] 2026-05-20 17:05:19.166 [pushpin::core::executor] spawning future with size 1664
+[DEBUG] 2026-05-20 17:05:19.166 [pushpin::connmgr::server] server-worker 1: allocating buffers
+[DEBUG] 2026-05-20 17:05:19.166 [pushpin::connmgr::zhttpsocket] adding req handle: filter=[1-]
+[DEBUG] 2026-05-20 17:05:19.166 [pushpin::connmgr::zhttpsocket] adding stream handle: filter=[1-]
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::core::executor] spawning future with size 1152
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::core::executor] spawning future with size 1800
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::connmgr::server] server-worker 1: started
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::connmgr::server] server-worker 1: task started: req_accept
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::connmgr::server] server-worker 1: task started: stream_accept
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::connmgr::server] server-worker 1: task started: req_handle
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::connmgr::server] server-worker 1: task started: stream_handle
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::connmgr::server] server-worker 1: task started: keep_alives
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::core::executor] spawning future with size 376
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::core::executor] spawning future with size 376
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::connmgr::zhttpsocket] server manager thread start
+[DEBUG] 2026-05-20 17:05:19.168 [pushpin::core::executor] spawning future with size 7528
+[DEBUG] 2026-05-20 17:05:19.169 [pushpin::connmgr::client] default policy: block outgoing connections to [127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16, ::1/128, fc00::/7, fe80::/10]
+[DEBUG] 2026-05-20 17:05:19.169 [pushpin::connmgr::client] client worker 0: starting
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::core::executor] spawning future with size 1400
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::connmgr::client] client-worker 0: allocating buffers
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::connmgr::zhttpsocket] adding server req handle
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::core::executor] spawning future with size 1120
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::core::executor] spawning future with size 1760
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::connmgr::zhttpsocket] adding server stream handle[DEBUG] 2026-05-20 17:05:19.170 [pushpin::core::executor] spawning future with size 408
+
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::connmgr::client] client-worker 0: started
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::connmgr::client] client worker 1: starting
+[DEBUG] 2026-05-20 17:05:19.170 [pushpin::connmgr::client] client-worker 0: task started: req_handle
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::core::executor] spawning future with size 1400
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::connmgr::client] client-worker 1: allocating buffers
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::connmgr::zhttpsocket] adding server req handle
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::connmgr::zhttpsocket] adding server stream handle
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::core::executor] spawning future with size 1120
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::core::executor] spawning future with size 1760
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::connmgr::client] client-worker 1: started
+[DEBUG] 2026-05-20 17:05:19.171 [pushpin::connmgr::client] client-worker 1: task started: req_handle
+[DEBUG] 2026-05-20 17:05:19.172 [pushpin::connmgr] zhttp server bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-client-in ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-client-in-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-client-out
+[DEBUG] 2026-05-20 17:05:19.172 [pushpin::connmgr::zhttpsocket] applying server stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-client-in] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-client-in-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-0538ef28/connmgr-client-out]
+[INFO] 2026-05-20 17:05:19.173 started
+[DEBUG] 2026-05-20 17:05:19.175 [pushpin::connmgr::client] client-worker 0: task started: stream_handle
+[DEBUG] 2026-05-20 17:05:19.175 [pushpin::connmgr::client] client-worker 0: task started: keep_alives
+[DEBUG] 2026-05-20 17:05:19.176 [pushpin::connmgr::client] client-worker 1: task started: stream_handle
+[DEBUG] 2026-05-20 17:05:19.176 [pushpin::connmgr::client] client-worker 1: task started: keep_alives
+[DEBUG] 2026-05-20 17:05:26.361 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:50200
+[DEBUG] 2026-05-20 17:05:26.361 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:05:26.361 [pushpin::connmgr::server] server-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:05:26.361 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:05:26.361 [pushpin::connmgr::server] server-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:05:26.361 [pushpin::connmgr::connection] server-conn 0-0-0: assigning id
+[DEBUG] 2026-05-20 17:05:26.365 [pushpin::connmgr::connection] server-conn 0-0-0: request: GET http://localhost:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:05:26.370 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:05:26.370 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:05:26.372 [pushpin::connmgr::client] client-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:05:26.372 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:05:26.372 [pushpin::connmgr::client] client-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:05:26.373 [pushpin::connmgr::connection] client-conn 0-0-e6045b36-e9d7-48e7-8288-f7f35b3ce342: request: GET http://localhost:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:05:26.373 [pushpin::connmgr::connection] client-conn 0-0-e6045b36-e9d7-48e7-8288-f7f35b3ce342: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:05:26.373 [pushpin::connmgr::connection] client-conn 0-0-e6045b36-e9d7-48e7-8288-f7f35b3ce342: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:05:26.373 [pushpin::connmgr::connection] client-conn 0-0-e6045b36-e9d7-48e7-8288-f7f35b3ce342: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:05:26.373 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:05:26.373 [pushpin::connmgr::connection] client-conn 0-0-e6045b36-e9d7-48e7-8288-f7f35b3ce342: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:05:26.374 [pushpin::connmgr::connection] client-conn 0-0-e6045b36-e9d7-48e7-8288-f7f35b3ce342: response: 200 OK
+[DEBUG] 2026-05-20 17:05:26.375 [pushpin::connmgr::connection] client-conn 0-0-e6045b36-e9d7-48e7-8288-f7f35b3ce342: leaving connection intact
+[DEBUG] 2026-05-20 17:05:26.375 [pushpin::connmgr::connection] client-conn 0-0-e6045b36-e9d7-48e7-8288-f7f35b3ce342: finished
+[DEBUG] 2026-05-20 17:05:26.375 [pushpin::connmgr::client] client-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:05:26.375 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:05:26.375 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:05:26.377 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:05:26.377 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:05:26.377 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:05:26.377 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: (data)
+[DEBUG] 2026-05-20 17:06:04.265 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:06:04.271 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:06:04.273 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:06:05.274 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:06:05.274 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:06:22.329 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for localhost
+[DEBUG] 2026-05-20 17:06:49.270 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:06:50.299 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:06:50.299 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:07:34.273 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:07:35.348 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:07:35.348 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:08:19.264 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:08:20.378 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:08:20.378 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:09:04.270 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:09:05.405 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:09:05.405 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:09:49.266 [pushpin::connmgr::server] server-worker 0: sending keep alives for 1 sessions
+[DEBUG] 2026-05-20 17:09:50.420 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:09:50.420 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:10:26.503 [pushpin::connmgr::connection] server-conn 0-0-0: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:10:26.503 [pushpin::connmgr::server] server-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:19:20.660 [pushpin::connmgr] starting...
+[DEBUG] 2026-05-20 17:19:20.662 [pushpin::connmgr] zhttp client bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-8ce5889f/connmgr-out ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-8ce5889f/connmgr-out-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-8ce5889f/connmgr-in
+[DEBUG] 2026-05-20 17:19:20.662 [pushpin::connmgr::zhttpsocket] manager thread start
+[DEBUG] 2026-05-20 17:19:20.662 [pushpin::core::executor] spawning future with size 7408
+[DEBUG] 2026-05-20 17:19:20.662 [pushpin::connmgr::zhttpsocket] applying stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-8ce5889f/connmgr-out] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-8ce5889f/connmgr-out-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-8ce5889f/connmgr-in]
+[DEBUG] 2026-05-20 17:19:20.663 [zmq] socket dropped
+[DEBUG] 2026-05-20 17:19:20.663 [zmq] socket dropped
+[DEBUG] 2026-05-20 17:19:20.663 [zmq] socket dropped
+[DEBUG] 2026-05-20 17:19:20.663 [zmq] socket dropped
+[DEBUG] 2026-05-20 17:19:20.663 [pushpin::connmgr::zhttpsocket] manager thread end
+[DEBUG] 2026-05-20 17:19:20.663 [zmq] context dropped
+[ERR] 2026-05-20 17:19:20.663 failed to bind 0.0.0.0:7677: Address already in use (os error 48)
+[DEBUG] 2026-05-20 17:20:34.202 [pushpin::connmgr] starting...
+[DEBUG] 2026-05-20 17:20:34.204 [pushpin::connmgr] zhttp client bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-out ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-out-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-in
+[DEBUG] 2026-05-20 17:20:34.204 [pushpin::connmgr::zhttpsocket] manager thread start
+[DEBUG] 2026-05-20 17:20:34.204 [pushpin::core::executor] spawning future with size 7408
+[DEBUG] 2026-05-20 17:20:34.205 [pushpin::connmgr::zhttpsocket] applying stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-out] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-out-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-in]
+[INFO] 2026-05-20 17:20:34.206 listening on 0.0.0.0:7677
+[DEBUG] 2026-05-20 17:20:34.206 [pushpin::connmgr::server] server-worker 0: starting
+[DEBUG] 2026-05-20 17:20:34.206 [pushpin::core::executor] spawning future with size 1664
+[DEBUG] 2026-05-20 17:20:34.207 [pushpin::connmgr::server] server-worker 0: allocating buffers
+[DEBUG] 2026-05-20 17:20:34.207 [pushpin::connmgr::zhttpsocket] adding req handle: filter=[0-]
+[DEBUG] 2026-05-20 17:20:34.207 [pushpin::connmgr::zhttpsocket] adding stream handle: filter=[0-]
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::core::executor] spawning future with size 1152
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::core::executor] spawning future with size 1800
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::server] server-worker 0: started
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::server] server-worker 1: starting
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::server] server-worker 0: task started: req_accept
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::server] server-worker 0: task started: stream_accept
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::server] server-worker 0: task started: req_handle
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::server] server-worker 0: task started: stream_handle
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::server] server-worker 0: task started: keep_alives
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::core::executor] spawning future with size 1664
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::server] server-worker 1: allocating buffers
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::zhttpsocket] adding req handle: filter=[1-]
+[DEBUG] 2026-05-20 17:20:34.209 [pushpin::connmgr::zhttpsocket] adding stream handle: filter=[1-]
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::core::executor] spawning future with size 1152
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::core::executor] spawning future with size 1800
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::connmgr::server] server-worker 1: started
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::connmgr::server] server-worker 1: task started: req_accept
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::connmgr::server] server-worker 1: task started: stream_accept
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::connmgr::server] server-worker 1: task started: req_handle
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::connmgr::server] server-worker 1: task started: stream_handle
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::connmgr::server] server-worker 1: task started: keep_alives
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::core::executor] spawning future with size 376
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::core::executor] spawning future with size 376
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::connmgr::zhttpsocket] server manager thread start
+[DEBUG] 2026-05-20 17:20:34.212 [pushpin::core::executor] spawning future with size 7528
+[DEBUG] 2026-05-20 17:20:34.213 [pushpin::connmgr::client] default policy: block outgoing connections to [127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16, ::1/128, fc00::/7, fe80::/10]
+[DEBUG] 2026-05-20 17:20:34.213 [pushpin::connmgr::client] client worker 0: starting
+[DEBUG] 2026-05-20 17:20:34.213 [pushpin::core::executor] spawning future with size 1400
+[DEBUG] 2026-05-20 17:20:34.213 [pushpin::connmgr::client] client-worker 0: allocating buffers
+[DEBUG] 2026-05-20 17:20:34.215 [pushpin::connmgr::zhttpsocket] adding server req handle
+[DEBUG] 2026-05-20 17:20:34.215 [pushpin::core::executor] spawning future with size 1120
+[DEBUG] 2026-05-20 17:20:34.215 [pushpin::core::executor] spawning future with size 1760
+[DEBUG] 2026-05-20 17:20:34.215 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:20:34.215 [pushpin::connmgr::client] client-worker 0: started
+[DEBUG] 2026-05-20 17:20:34.215 [pushpin::connmgr::client] client-worker 0: task started: req_handle
+[[DEBUG] 2026-05-20 17:20:34.215 [pushpin::connmgr::zhttpsocket] adding server stream handle
+DEBUG] 2026-05-20 17:20:34.215 [pushpin::connmgr::client] client worker 1: starting
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::core::executor] spawning future with size 1400
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::connmgr::client] client-worker 1: allocating buffers
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::connmgr::zhttpsocket] adding server req handle
+[DEBUG[DEBUG] 2026-05-20 17:20:34.216 [pushpin::core::executor] spawning future with size 1120
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::core::executor] spawning future with size 1760
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::connmgr::client] client-worker 1: started
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::connmgr::client] client-worker 1: task started: req_handle
+] 2026-05-20 17:20:34.216 [pushpin::connmgr::zhttpsocket] adding server stream handle
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::connmgr] zhttp server bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-client-in ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-client-in-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-client-out
+[DEBUG] 2026-05-20 17:20:34.216 [pushpin::connmgr::zhttpsocket] applying server stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-client-in] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-client-in-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-ac0cf7bd/connmgr-client-out]
+[INFO] 2026-05-20 17:20:34.217 started
+[DEBUG] 2026-05-20 17:20:34.218 [pushpin::connmgr::client] client-worker 0: task started: stream_handle
+[DEBUG] 2026-05-20 17:20:34.218 [pushpin::connmgr::client] client-worker 0: task started: keep_alives
+[DEBUG] 2026-05-20 17:20:34.219 [pushpin::connmgr::client] client-worker 1: task started: stream_handle
+[DEBUG] 2026-05-20 17:20:34.219 [pushpin::connmgr::client] client-worker 1: task started: keep_alives
+[DEBUG] 2026-05-20 17:21:37.649 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:54203
+[DEBUG] 2026-05-20 17:21:37.649 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:21:37.649 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:54204
+[DEBUG] 2026-05-20 17:21:37.649 [pushpin::connmgr::server] server-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:21:37.649 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:21:37.649 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 17:21:37.649 [pushpin::connmgr::server] server-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::server] server-worker 1: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::connection] server-conn 0-0-0: assigning id
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:54205
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::server] server-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::connection] server-conn 1-0-0: assigning id
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:54206
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::connection] server-conn 1-0-0: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::connection] server-conn 0-0-0: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::server] server-worker 0: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::server] server-worker 1: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::server] server-worker 1: task started: connection-1
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::connection] server-conn 1-1-1: assigning id
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::connection] server-conn 1-1-1: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:37.650 [pushpin::connmgr::server] server-worker 0: task started: connection-1
+[DEBUG] 2026-05-20 17:21:37.651 [pushpin::connmgr::connection] server-conn 0-1-1: assigning id
+[DEBUG] 2026-05-20 17:21:37.651 [pushpin::connmgr::connection] server-conn 0-1-1: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:37.654 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.654 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.654 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.654 [pushpin::connmgr::connection] server-conn 1-1-1: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.654 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.654 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.654 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.654 [pushpin::connmgr::connection] server-conn 0-1-1: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::client] client-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::client] client-worker 0: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::client] client-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::client] client-worker 1: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::client] client-worker 1: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::client] client-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] [DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 1-0-db823793-876b-429e-b3d1-122c4230f7e5: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+client-conn 0-0-75ff7e65-9522-4d64-a740-424009b75d3f: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 0-0-75ff7e65-9522-4d64-a740-424009b75d3f: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 1-0-db823793-876b-429e-b3d1-122c4230f7e5: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::client] client-worker 0: task started: connection-1
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::client] client-worker 1: task started: connection-1
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 0-1-4c9914c0-d42c-49e1-a4a6-a79fcefda1ea: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 1-1-63b78d3d-735a-4580-b123-4bc2791f0fd3: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 0-1-4c9914c0-d42c-49e1-a4a6-a79fcefda1ea: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 1-1-63b78d3d-735a-4580-b123-4bc2791f0fd3: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 0-0-75ff7e65-9522-4d64-a740-424009b75d3f: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:21:37.657 [pushpin::connmgr::connection] client-conn 1-0-db823793-876b-429e-b3d1-122c4230f7e5: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 0-1-4c9914c0-d42c-49e1-a4a6-a79fcefda1ea: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 1-1-63b78d3d-735a-4580-b123-4bc2791f0fd3: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::client] client-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 1-0-db823793-876b-429e-b3d1-122c4230f7e5: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::client] client-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 1-1-63b78d3d-735a-4580-b123-4bc2791f0fd3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 1-0-db823793-876b-429e-b3d1-122c4230f7e5: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 0-0-75ff7e65-9522-4d64-a740-424009b75d3f: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 0-1-4c9914c0-d42c-49e1-a4a6-a79fcefda1ea: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 0-0-75ff7e65-9522-4d64-a740-424009b75d3f: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 0-1-4c9914c0-d42c-49e1-a4a6-a79fcefda1ea: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:21:37.658 [pushpin::connmgr::connection] client-conn 1-1-63b78d3d-735a-4580-b123-4bc2791f0fd3: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 0-1-4c9914c0-d42c-49e1-a4a6-a79fcefda1ea: response: 200 OK
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 0-1-4c9914c0-d42c-49e1-a4a6-a79fcefda1ea: leaving connection intact
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 1-0-db823793-876b-429e-b3d1-122c4230f7e5: response: 200 OK
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 0-1-4c9914c0-d42c-49e1-a4a6-a79fcefda1ea: finished
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 1-0-db823793-876b-429e-b3d1-122c4230f7e5: leaving connection intact
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::client] client-worker 0: task stopped: connection-1
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 1-0-db823793-876b-429e-b3d1-122c4230f7e5: finished
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 0-0-75ff7e65-9522-4d64-a740-424009b75d3f: response: 200 OK
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::client] client-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 0-0-75ff7e65-9522-4d64-a740-424009b75d3f: leaving connection intact
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 1-1-63b78d3d-735a-4580-b123-4bc2791f0fd3: response: 200 OK
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 0-0-75ff7e65-9522-4d64-a740-424009b75d3f: finished
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::client] client-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 1-1-63b78d3d-735a-4580-b123-4bc2791f0fd3: leaving connection intact
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::connection] client-conn 1-1-63b78d3d-735a-4580-b123-4bc2791f0fd3: finished
+[DEBUG] 2026-05-20 17:21:37.660 [pushpin::connmgr::client] client-worker 1: task stopped: connection-1
+[DEBUG] 2026-05-20 17:21:37.661 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.661 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:21:37.661 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.661 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:21:37.661 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.661 [pushpin::connmgr::connection] server-conn 1-1-1: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:21:37.661 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.661 [pushpin::connmgr::connection] server-conn 0-1-1: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:21:37.663 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.663 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::connection] server-conn 0-1-1: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::connection] server-conn 1-1-1: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: (data)
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::connection] server-conn 0-1-1: handle packet: (data)
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: (data)
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:37.664 [pushpin::connmgr::connection] server-conn 1-1-1: handle packet: (data)
+[DEBUG] 2026-05-20 17:21:39.836 [pushpin::connmgr::connection] server-conn 1-0-0: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:21:39.836 [pushpin::connmgr::connection] server-conn 0-1-1: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:21:39.836 [pushpin::connmgr::server] server-worker 0: task stopped: connection-1
+[DEBUG] 2026-05-20 17:21:39.836 [pushpin::connmgr::connection] server-conn 0-0-0: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:21:39.836 [pushpin::connmgr::server] server-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:21:39.836 [pushpin::connmgr::server] server-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 17:21:39.836 [pushpin::connmgr::connection] server-conn 1-1-1: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:21:39.836 [pushpin::connmgr::server] server-worker 1: task stopped: connection-1
+[DEBUG] 2026-05-20 17:21:49.034 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:54420
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:54421
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::server] server-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::server] server-worker 1: stream conn starting 1 1/25000
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::server] server-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::server] server-worker 1: task started: connection-1
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::connection] server-conn 0-0-2: assigning id
+[DEBUG] 2026-05-20 17:21:49.035 [pushpin::connmgr::connection] server-conn 1-1-2: assigning id
+[DEBUG] 2026-05-20 17:21:49.036 [pushpin::connmgr::connection] server-conn 1-1-2: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:49.036 [pushpin::connmgr::connection] server-conn 0-0-2: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:49.036 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:54424
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::server] server-worker 0: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::server] server-worker 0: task started: connection-1
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::connection] server-conn 0-1-3: assigning id
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::connection] server-conn 0-1-3: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:54425
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::server] server-worker 1: stream conn starting 0 2/25000
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::server] server-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::connection] server-conn 1-0-3: assigning id
+[DEBUG] 2026-05-20 17:21:49.037 [pushpin::connmgr::connection] server-conn 1-0-3: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:49.039 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.039 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.039 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.040 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.040 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.040 [pushpin::connmgr::connection] server-conn 0-1-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.040 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.040 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::connmgr::client] client-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::connmgr::client] client-worker 1: stream conn starting 1 1/25000
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::connmgr::client] client-worker 0: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::connmgr::client] client-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::connmgr::client] client-worker 1: stream conn starting 0 2/25000
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::connmgr::client] client-worker 1: task started: connection-1
+[DEBUG] 2026-05-20 17:21:49.041 [pushpin::connmgr::connection] client-conn 0-0-5063d252-1045-4404-9573-037cf794b547: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 1-1-9a79ca0c-e21c-4df6-af72-57d39e1b82ff: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 0-0-5063d252-1045-4404-9573-037cf794b547: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 1-1-9a79ca0c-e21c-4df6-af72-57d39e1b82ff: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::client] client-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::client] client-worker 0: task started: connection-1
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 1-0-853fd387-2cce-4d24-b983-0f739286df6e: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 0-1-683fac56-8de5-4fd2-9258-8e8d3af59dfc: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 1-0-853fd387-2cce-4d24-b983-0f739286df6e: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 0-1-683fac56-8de5-4fd2-9258-8e8d3af59dfc: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 1-1-9a79ca0c-e21c-4df6-af72-57d39e1b82ff: reusing connection to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 0-1-683fac56-8de5-4fd2-9258-8e8d3af59dfc: reusing connection to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 1-0-853fd387-2cce-4d24-b983-0f739286df6e: reusing connection to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 0-0-5063d252-1045-4404-9573-037cf794b547: reusing connection to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::client] client-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 1-1-9a79ca0c-e21c-4df6-af72-57d39e1b82ff: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::client] client-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.042 [pushpin::connmgr::connection] client-conn 1-0-853fd387-2cce-4d24-b983-0f739286df6e: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.043 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.043 [pushpin::connmgr::connection] client-conn 0-0-5063d252-1045-4404-9573-037cf794b547: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.043 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.043 [pushpin::connmgr::connection] client-conn 0-1-683fac56-8de5-4fd2-9258-8e8d3af59dfc: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.043 [pushpin::connmgr::connection] client-conn 1-1-9a79ca0c-e21c-4df6-af72-57d39e1b82ff: response: 200 OK
+[DEBUG] 2026-05-20 17:21:49.043 [pushpin::connmgr::connection] client-conn 1-1-9a79ca0c-e21c-4df6-af72-57d39e1b82ff: leaving connection intact
+[DEBUG] 2026-05-20 17:21:49.043 [pushpin::connmgr::connection] client-conn 1-1-9a79ca0c-e21c-4df6-af72-57d39e1b82ff: finished
+[DEBUG] 2026-05-20 17:21:49.043 [pushpin::connmgr::connection] client-conn 0-0-5063d252-1045-4404-9573-037cf794b547: response: 200 OK
+[DEBUG] 2026-05-20 17:21:49.044 [pushpin::connmgr::connection] client-conn 0-0-5063d252-1045-4404-9573-037cf794b547: leaving connection intact
+[DEBUG] 2026-05-20 17:21:49.044 [pushpin::connmgr::connection] client-conn 0-0-5063d252-1045-4404-9573-037cf794b547: finished
+[DEBUG] 2026-05-20 17:21:49.044 [pushpin::connmgr::client] client-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:21:49.044 [pushpin::connmgr::connection] client-conn 0-1-683fac56-8de5-4fd2-9258-8e8d3af59dfc: response: 200 OK
+[DEBUG] 2026-05-20 17:21:49.044 [pushpin::connmgr::connection] client-conn 0-1-683fac56-8de5-4fd2-9258-8e8d3af59dfc: leaving connection intact
+[DEBUG] 2026-05-20 17:21:49.044 [pushpin::connmgr::connection] client-conn 0-1-683fac56-8de5-4fd2-9258-8e8d3af59dfc: finished
+[DEBUG] 2026-05-20 17:21:49.044 [pushpin::connmgr::client] client-worker 0: task stopped: connection-1
+[DEBUG] 2026-05-20 17:21:49.045 [pushpin::connmgr::client] client-worker 1: task stopped: connection-1
+[DEBUG] 2026-05-20 17:21:49.045 [pushpin::connmgr::connection] client-conn 1-0-853fd387-2cce-4d24-b983-0f739286df6e: response: 200 OK
+[DEBUG] 2026-05-20 17:21:49.045 [pushpin::connmgr::connection] client-conn 1-0-853fd387-2cce-4d24-b983-0f739286df6e: leaving connection intact
+[DEBUG] 2026-05-20 17:21:49.045 [pushpin::connmgr::connection] client-conn 1-0-853fd387-2cce-4d24-b983-0f739286df6e: finished
+[DEBUG] 2026-05-20 17:21:49.045 [pushpin::connmgr::client] client-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 17:21:49.046 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.046 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:21:49.046 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.046 [pushpin::connmgr::connection] server-conn 0-1-3: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:21:49.046 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.046 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:21:49.047 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.047 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:21:49.048 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.048 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.048 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.048 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.048 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.048 [pushpin::connmgr::connection] server-conn 0-1-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.048 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.048 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:21:49.049 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.049 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: (data)
+[DEBUG] 2026-05-20 17:21:49.049 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.049 [pushpin::connmgr::connection] server-conn 0-1-3: handle packet: (data)
+[DEBUG] 2026-05-20 17:21:49.049 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.049 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: (data)
+[DEBUG] 2026-05-20 17:21:49.049 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:21:49.049 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: (data)
+[DEBUG] 2026-05-20 17:22:04.312 [pushpin::connmgr::server] server-worker 0: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:22:04.313 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:04.313 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:04.313 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:04.313 [pushpin::connmgr::connection] server-conn 0-1-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:04.317 [pushpin::connmgr::server] server-worker 1: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:22:04.318 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:04.318 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:04.318 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:04.318 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:05.311 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:05.311 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:06.314 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:06.314 [pushpin::connmgr::connection] server-conn 0-1-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:07.316 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:07.316 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:08.317 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:08.317 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:44.513 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for 127.0.0.1
+[DEBUG] 2026-05-20 17:22:44.514 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for 127.0.0.1
+[DEBUG] 2026-05-20 17:22:44.514 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for 127.0.0.1
+[DEBUG] 2026-05-20 17:22:44.514 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for 127.0.0.1
+[DEBUG] 2026-05-20 17:22:49.293 [pushpin::connmgr::server] server-worker 0: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:22:49.300 [pushpin::connmgr::server] server-worker 1: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:22:50.311 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:50.311 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:51.310 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:51.311 [pushpin::connmgr::connection] server-conn 0-1-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:52.311 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:52.311 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:22:53.311 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:22:53.311 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:23:34.282 [pushpin::connmgr::server] server-worker 0: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:23:34.288 [pushpin::connmgr::server] server-worker 1: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:23:35.342 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:23:35.342 [pushpin::connmgr::connection] server-conn 0-0-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:23:36.344 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:23:36.344 [pushpin::connmgr::connection] server-conn 0-1-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:23:37.345 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:23:37.345 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:23:38.347 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:23:38.347 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[[DEBUG] 2026-05-20 17:23:54.786 [pushpin::connmgr::connection] DEBUG] 2026-05-20 17:23:54.786 [pushpin::connmgr::connection] server-conn 0-0-2: process error: server-conn 1-0-3: process error: CoreHttp([INFO] 2026-05-20 17:23:54.786 stopping...
+Io(Kind(UnexpectedEof)))
+CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::connection] server-conn 0-1-3: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 0: task stopped: connection-1
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::connection] server-conn 1-1-2: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 1: task stopped: connection-1
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 0: task stopped: keep_alives
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 0: task stopped: req_handle
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 1: task stopped: keep_alives
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 0: task stopped: stream_handle
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 0: task stopped: req_accept
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 0: task stopped: stream_accept
+[DEBUG] 2026-05-20 17:23:54.787 [pushpin::connmgr::server] server-worker 1: task stopped: req_handle
+[DEBUG] 2026-05-20 17:23:54.788 [pushpin::connmgr::server] server-worker 1: task stopped: stream_handle
+[DEBUG] 2026-05-20 17:23:54.788 [pushpin::connmgr::server] server-worker 1: task stopped: req_accept
+[DEBUG] 2026-05-20 17:23:54.788 [pushpin::connmgr::server] server-worker 1: task stopped: stream_accept
+[DEBUG] 2026-05-20 17:23:54.805 [pushpin::connmgr::server] server-worker 0: stopped
+[DEBUG] 2026-05-20 17:23:59.341 [pushpin::connmgr] starting...
+[DEBUG] 2026-05-20 17:23:59.341 [pushpin::connmgr] zhttp client bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-out ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-out-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-in
+[DEBUG] 2026-05-20 17:23:59.341 [pushpin::connmgr::zhttpsocket] manager thread start
+[DEBUG] 2026-05-20 17:23:59.342 [pushpin::core::executor] spawning future with size 7408
+[DEBUG] 2026-05-20 17:23:59.342 [pushpin::connmgr::zhttpsocket] applying stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-out] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-out-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-in]
+[INFO] 2026-05-20 17:23:59.342 listening on 0.0.0.0:7677
+[DEBUG] 2026-05-20 17:23:59.342 [pushpin::connmgr::server] server-worker 0: starting
+[DEBUG] 2026-05-20 17:23:59.343 [pushpin::core::executor] spawning future with size 1664
+[DEBUG] 2026-05-20 17:23:59.343 [pushpin::connmgr::server] server-worker 0: allocating buffers
+[DEBUG] 2026-05-20 17:23:59.343 [pushpin::connmgr::zhttpsocket] adding req handle: filter=[0-]
+[DEBUG] 2026-05-20 17:23:59.343 [pushpin::connmgr::zhttpsocket] adding stream handle: filter=[0-]
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::core::executor] spawning future with size 1152
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::core::executor] spawning future with size 1800
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::server] server-worker 0: started
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::server] server-worker 1: starting
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::server] server-worker 0: task started: req_accept
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::server] server-worker 0: task started: stream_accept
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::server] server-worker 0: task started: req_handle
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::server] server-worker 0: task started: stream_handle
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::server] server-worker 0: task started: keep_alives
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::core::executor] spawning future with size 1664
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::server] server-worker 1: allocating buffers
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::zhttpsocket] adding req handle: filter=[1-]
+[DEBUG] 2026-05-20 17:23:59.345 [pushpin::connmgr::zhttpsocket] adding stream handle: filter=[1-]
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::core::executor] spawning future with size 952
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::core::executor] spawning future with size 1152
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::core::executor] spawning future with size 1800
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::connmgr::server] server-worker 1: started
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::connmgr::server] server-worker 1: task started: req_accept
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::connmgr::server] server-worker 1: task started: stream_accept
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::connmgr::server] server-worker 1: task started: req_handle
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::connmgr::server] server-worker 1: task started: stream_handle
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::connmgr::server] server-worker 1: task started: keep_alives
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::core::executor] spawning future with size 376
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::connmgr::zhttpsocket] server manager thread start
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::core::executor] spawning future with size 376
+[DEBUG] 2026-05-20 17:23:59.348 [pushpin::core::executor] spawning future with size 7528
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::connmgr::client] default policy: block outgoing connections to [127.0.0.0/8, 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16, 169.254.0.0/16, ::1/128, fc00::/7, fe80::/10]
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::connmgr::client] client worker 0: starting
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::core::executor] spawning future with size 1400
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::connmgr::client] client-worker 0: allocating buffers
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::connmgr::zhttpsocket] adding server req handle
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::core::executor] spawning future with size 1120
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::core::executor] spawning future with size 1760
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::connmgr::client] client-worker 0: started
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::connmgr::zhttpsocket] adding server stream handle
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::connmgr::client] client-worker 0: task started: req_handle
+[DEBUG] 2026-05-20 17:23:59.349 [pushpin::connmgr::client] client worker 1: starting
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::core::executor] spawning future with size 1400
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::connmgr::client] client-worker 1: allocating buffers
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::connmgr::zhttpsocket] adding server req handle
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::core::executor] spawning future with size 1120
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::core::executor] spawning future with size 1760
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::core::executor] spawning future with size 408
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::connmgr::client] client-worker 1: started
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::connmgr::zhttpsocket] adding server stream handle
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::connmgr::client] client-worker 1: task started: req_handle
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::connmgr] zhttp server bind ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-client-in ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-client-in-stream ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-client-out
+[DEBUG] 2026-05-20 17:23:59.350 [pushpin::connmgr::zhttpsocket] applying server stream specs: [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-client-in] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-client-in-stream] [bind:ipc:///var/folders/8c/hytbg0yj35d38zwtj6zdby4m0000gn/T/pushpin-2f8367ca/connmgr-client-out]
+[INFO] 2026-05-20 17:23:59.350 started
+[DEBUG] 2026-05-20 17:23:59.352 [pushpin::connmgr::client] client-worker 0: task started: stream_handle
+[DEBUG] 2026-05-20 17:23:59.352 [pushpin::connmgr::client] client-worker 0: task started: keep_alives
+[DEBUG] 2026-05-20 17:23:59.353 [pushpin::connmgr::client] client-worker 1: task started: stream_handle
+[DEBUG] 2026-05-20 17:23:59.353 [pushpin::connmgr::client] client-worker 1: task started: keep_alives
+[DEBUG] 2026-05-20 17:24:03.809 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:56798
+[DEBUG] 2026-05-20 17:24:03.809 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:24:03.809 [pushpin::connmgr::server] server-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:24:03.809 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:24:03.809 [pushpin::connmgr::server] server-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:24:03.809 [pushpin::connmgr::connection] server-conn 0-0-0: assigning id
+[DEBUG] 2026-05-20 17:24:03.810 [pushpin::connmgr::connection] server-conn 0-0-0: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:56801
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::connmgr::server] server-worker 1: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::connmgr::server] server-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::connmgr::connection] server-conn 1-0-0: assigning id
+[DEBUG] 2026-05-20 17:24:03.811 [pushpin::connmgr::connection] server-conn 1-0-0: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::client] client-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::client] client-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] client-conn 0-0-2b2b8e1d-2c63-47d6-88e5-bc9ca2bef39f: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:56802
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] client-conn 0-0-2b2b8e1d-2c63-47d6-88e5-bc9ca2bef39f: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::server] server-worker 0: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] client-conn 0-0-2b2b8e1d-2c63-47d6-88e5-bc9ca2bef39f: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::server] server-worker 0: task started: connection-1
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] server-conn 0-1-1: assigning id
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:56803
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] server-conn 0-1-1: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::server] server-worker 1: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::server] server-worker 1: task started: connection-1
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] server-conn 1-1-1: assigning id
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] server-conn 1-1-1: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:03.812 [pushpin::connmgr::connection] client-conn 0-0-2b2b8e1d-2c63-47d6-88e5-bc9ca2bef39f: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::connection] client-conn 0-0-2b2b8e1d-2c63-47d6-88e5-bc9ca2bef39f: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::client] client-worker 1: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::client] client-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::connection] client-conn 1-0-56a0da71-7ceb-42e3-9581-fcf66d01cd3d: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::connection] server-conn 1-1-1: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::connection] client-conn 1-0-56a0da71-7ceb-42e3-9581-fcf66d01cd3d: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::connection] server-conn 0-1-1: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.813 [pushpin::connmgr::connection] client-conn 1-0-56a0da71-7ceb-42e3-9581-fcf66d01cd3d: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::client] client-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 1-0-56a0da71-7ceb-42e3-9581-fcf66d01cd3d: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 0-0-2b2b8e1d-2c63-47d6-88e5-bc9ca2bef39f: response: 200 OK
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 1-0-56a0da71-7ceb-42e3-9581-fcf66d01cd3d: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 0-0-2b2b8e1d-2c63-47d6-88e5-bc9ca2bef39f: leaving connection intact
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 0-0-2b2b8e1d-2c63-47d6-88e5-bc9ca2bef39f: finished
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::client] client-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::client] client-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::client] client-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 0-0-97b2fbb2-1376-408d-851d-5d5c502ab840: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::client] client-worker 1: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::core::executor] spawning future with size 12768[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 0-0-97b2fbb2-1376-408d-851d-5d5c502ab840: resolving: [127.0.0.1]
+
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::client] client-worker 1: task started: connection-1
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 1-1-3dc0ee89-39cb-407b-8f92-63e42db54821: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 0-0-97b2fbb2-1376-408d-851d-5d5c502ab840: reusing connection to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 1-1-3dc0ee89-39cb-407b-8f92-63e42db54821: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::connection] client-conn 1-1-3dc0ee89-39cb-407b-8f92-63e42db54821: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:24:03.814 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 0-0-97b2fbb2-1376-408d-851d-5d5c502ab840: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 1-0-56a0da71-7ceb-42e3-9581-fcf66d01cd3d: response: 200 OK
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 1-0-56a0da71-7ceb-42e3-9581-fcf66d01cd3d: leaving connection intact
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 1-0-56a0da71-7ceb-42e3-9581-fcf66d01cd3d: finished
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::client] client-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::client] client-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 1-1-3dc0ee89-39cb-407b-8f92-63e42db54821: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 1-1-3dc0ee89-39cb-407b-8f92-63e42db54821: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 0-0-97b2fbb2-1376-408d-851d-5d5c502ab840: response: 200 OK
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 0-0-97b2fbb2-1376-408d-851d-5d5c502ab840: leaving connection intact
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] client-conn 0-0-97b2fbb2-1376-408d-851d-5d5c502ab840: finished
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::client] client-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.815 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::connection] server-conn 0-0-0: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::connection] client-conn 1-1-3dc0ee89-39cb-407b-8f92-63e42db54821: response: 200 OK
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::connection] client-conn 1-1-3dc0ee89-39cb-407b-8f92-63e42db54821: leaving connection intact
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::connection] client-conn 1-1-3dc0ee89-39cb-407b-8f92-63e42db54821: finished
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::client] client-worker 1: task stopped: connection-1
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::connection] server-conn 0-1-1: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.816 [pushpin::connmgr::connection] server-conn 1-0-0: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:03.817 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.817 [pushpin::connmgr::connection] server-conn 1-1-1: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:24:03.817 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.817 [pushpin::connmgr::connection] server-conn 0-1-1: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.817 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.817 [pushpin::connmgr::connection] server-conn 0-1-1: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:03.817 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.817 [pushpin::connmgr::connection] server-conn 1-1-1: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:03.818 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:03.818 [pushpin::connmgr::connection] server-conn 1-1-1: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:21.033 [pushpin::connmgr::connection] server-conn 0-0-0: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:24:21.033 [pushpin::connmgr::server] server-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:24:21.033 [pushpin::connmgr::connection] server-conn 1-0-0: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:24:21.033 [pushpin::connmgr::server] server-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 17:24:21.033 [pushpin::connmgr::connection] server-conn 0-1-1: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:24:21.034 [pushpin::connmgr::server] server-worker 0: task stopped: connection-1
+[DEBUG] 2026-05-20 17:24:21.034 [pushpin::connmgr::connection] server-conn 1-1-1: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:24:21.034 [pushpin::connmgr::server] server-worker 1: task stopped: connection-1
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:57130
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 0: stream conn starting 1 1/25000
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 0: task started: connection-1
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::connection] server-conn 0-1-2: assigning id
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::connection] server-conn 0-1-2: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:57131
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 1: stream conn starting 1 1/25000
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 1: task started: connection-1
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:57133
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::connection] server-conn 1-1-2: assigning id
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 0: plain accept
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::connection] server-conn 1-1-2: request: GET http[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 0: stream conn starting 0 2/://127.0.0.1:7676/stream?channel=esports-1
+25000
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::connection] server-conn 0-0-3: assigning id
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::listener] accepted connection from 127.0.0.1:57132
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::connection] server-conn 0-0-3: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 1: plain accept
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 1: stream conn starting 0 2/25000
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::core::executor] spawning future with size 7328
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::server] server-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::connection] server-conn 1-0-3: assigning id
+[DEBUG] 2026-05-20 17:24:21.066 [pushpin::connmgr::connection] server-conn 1-0-3: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:21.068 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.068 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.068 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.068 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.068 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.068 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.068 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.068 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.071 [pushpin::connmgr::client] client-worker 0: stream conn starting 0 1/25000
+[DEBUG] 2026-05-20 17:24:21.071 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:24:21.071 [pushpin::connmgr::client] client-worker 0: stream conn starting 1 2/25000
+[DEBUG] 2026-05-20 17:24:21.071 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:24:21.071 [pushpin::connmgr::client] client-worker 1: stream conn starting 1 1/25000
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:24:21.071 [pushpin::connmgr::client] client-worker 0: task started: connection-0
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::client] client-worker 1: stream conn starting 0 2/25000
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::connection] client-conn 0-0-6cd7f969-8b63-4ad3-8d8d-9d9e880460b3: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::core::executor] spawning future with size 12768
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::client] client-worker 1: task started: connection-1
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::connection] client-conn 1-1-4b31ce7e-f24b-425e-8b6d-0927733cd2d4: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::connection] client-conn 1-1-4b31ce7e-f24b-425e-8b6d-0927733cd2d4: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::client] client-worker 1: task started: connection-0
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::connection] client-conn 1-0-e3abf275-f668-46f7-81f2-eb17381aae97: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::connection] client-conn 1-0-e3abf275-f668-46f7-81f2-eb17381aae97: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::connection] client-conn 0-0-6cd7f969-8b63-4ad3-8d8d-9d9e880460b3: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::client] client-worker 0: task started: connection-1
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::connection] client-conn 0-1-6710557c-a17f-4a5c-8ec0-26eb8f1b1d6e: request: GET http://127.0.0.1:7676/stream?channel=esports-1
+[DEBUG] 2026-05-20 17:24:21.072 [pushpin::connmgr::connection] client-conn 0-1-6710557c-a17f-4a5c-8ec0-26eb8f1b1d6e: resolving: [127.0.0.1]
+[DEBUG] 2026-05-20 17:24:21.073 [pushpin::connmgr::connection] client-conn 1-1-4b31ce7e-f24b-425e-8b6d-0927733cd2d4: reusing connection to [DEBUG] 2026-05-20 17:24:21.073 [pushpin::connmgr::connection] client-conn 0-0-6cd7f969-8b63-4ad3-8d8d-9d9e880460b3: reusing connection to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:24:21.073 [pushpin::connmgr::connection] client-conn 0-1-6710557c-a17f-4a5c-8ec0-26eb8f1b1d6e: reusing connection to 127.0.0.1:7676
+127.0.0.1:7676
+[DEBUG] 2026-05-20 17:24:21.073 [pushpin::connmgr::connection] client-conn 1-0-e3abf275-f668-46f7-81f2-eb17381aae97: connecting to one of [127.0.0.1:7676]
+[DEBUG] 2026-05-20 17:24:21.075 [pushpin::connmgr::connection] client-conn 1-0-e3abf275-f668-46f7-81f2-eb17381aae97: connected to 127.0.0.1:7676
+[DEBUG] 2026-05-20 17:24:21.076 [pushpin::connmgr::client] client-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.076 [pushpin::connmgr::connection] client-conn 1-1-4b31ce7e-f24b-425e-8b6d-0927733cd2d4: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.077 [pushpin::connmgr::client] client-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.077 [pushpin::connmgr::connection] client-conn 1-0-e3abf275-f668-46f7-81f2-eb17381aae97: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.077 [pushpin::connmgr::client] client-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.077 [pushpin::connmgr::connection] client-conn 0-0-6cd7f969-8b63-4ad3-8d8d-9d9e880460b3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.078 [pushpin::connmgr::connection] client-conn 0-0-6cd7f969-8b63-4ad3-8d8d-9d9e880460b3: response: 200 OK
+[DEBUG] 2026-05-20 17:24:21.078 [pushpin::connmgr::connection] client-conn 1-0-e3abf275-f668-46f7-81f2-eb17381aae97: response: 200 OK
+[DEBUG] 2026-05-20 17:24:21.078 [pushpin::connmgr::connection] client-conn 0-0-6cd7f969-8b63-4ad3-8d8d-9d9e880460b3: leaving connection intact
+[DEBUG] 2026-05-20 17:24:21.078 [pushpin::connmgr::connection] client-conn 0-0-6cd7f969-8b63-4ad3-8d8d-9d9e880460b3: finished
+[DEBUG] 2026-05-20 17:24:21.078 [pushpin::connmgr::connection] client-conn 1-0-e3abf275-f668-46f7-81f2-eb17381aae97: leaving connection intact
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::client] client-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::connection] client-conn 1-0-e3abf275-f668-46f7-81f2-eb17381aae97: finished
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::connection] client-conn 0-1-6710557c-a17f-4a5c-8ec0-26eb8f1b1d6e: response: 200 OK
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::client] client-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::connection] client-conn 0-1-6710557c-a17f-4a5c-8ec0-26eb8f1b1d6e: leaving connection intact
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::connection] client-conn 0-1-6710557c-a17f-4a5c-8ec0-26eb8f1b1d6e: finished
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::client] client-worker 0: task stopped: connection-1
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::client] client-worker 0: queued zmq message for 0 conns
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::connection] client-conn 1-1-4b31ce7e-f24b-425e-8b6d-0927733cd2d4: response: 200 OK
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::connection] client-conn 1-1-4b31ce7e-f24b-425e-8b6d-0927733cd2d4: leaving connection intact
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::connection] client-conn 1-1-4b31ce7e-f24b-425e-8b6d-0927733cd2d4: finished
+[DEBUG] 2026-05-20 17:24:21.079 [pushpin::connmgr::client] client-worker 1: task stopped: connection-1
+[DEBUG] 2026-05-20 17:24:21.082 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.082 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:24:21.082 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.082 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.082 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:24:21.082 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:24:21.082 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.082 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: handoff-start
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:21.085 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:21.087 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:24.355 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:24.355 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:24.355 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:24.355 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:24.355 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:24.355 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:24.355 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:24.355 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:24.356 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:24.356 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:24.356 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:24.356 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:24.356 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:24.356 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:24.356 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:24.356 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:25.357 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:25.357 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:26.359 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:26.359 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:27.360 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:27.360 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:28.361 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:28.361 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:24:36.263 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:36.263 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:36.263 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:36.263 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:36.263 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:36.263 [pushpin::connmgr::connection] server-conn [DEBUG] 2026-05-20 17:24:36.263 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:24:36.263 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: (data)
+1-1-2: handle packet: (data)
+[DEBUG] 2026-05-20 17:24:44.452 [pushpin::connmgr::server] server-worker 1: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:24:44.454 [pushpin::connmgr::server] server-worker 0: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:25:10.396 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:25:10.396 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:25:11.397 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:25:11.397 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:25:12.398 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:25:12.398 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:25:13.399 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:25:13.399 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:25:16.547 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for 127.0.0.1
+[DEBUG] 2026-05-20 17:25:16.548 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for 127.0.0.1
+[DEBUG] 2026-05-20 17:25:16.548 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for 127.0.0.1
+[DEBUG] 2026-05-20 17:25:16.548 [pushpin::connmgr::connection] closing idle connection to 127.0.0.1:7676 for 127.0.0.1
+[DEBUG] 2026-05-20 17:25:29.448 [pushpin::connmgr::server] server-worker 1: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:25:29.450 [pushpin::connmgr::server] server-worker 0: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:25:55.410 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:25:55.411 [pushpin::connmgr::connection] server-conn 0-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:25:56.412 [pushpin::connmgr::server] server-worker 0: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:25:56.412 [pushpin::connmgr::connection] server-conn 0-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:25:57.414 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:25:57.414 [pushpin::connmgr::connection] server-conn 1-0-3: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:25:58.416 [pushpin::connmgr::server] server-worker 1: queued zmq message for 1 conns
+[DEBUG] 2026-05-20 17:25:58.416 [pushpin::connmgr::connection] server-conn 1-1-2: handle packet: keep-alive
+[DEBUG] 2026-05-20 17:26:14.445 [pushpin::connmgr::server] server-worker 0: sending keep alives for 2 sessions
+[DEBUG] 2026-05-20 17:26:14.451 [pushpin::connmgr::server] server-worker 1: sending keep alives for 2 sessions
+[INFO] 2026-05-20 17:26:33.032 stopping...
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::connection] server-conn 0-1-2: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::connection] server-conn 1-1-2: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 1: task stopped: connection-1
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::connection] server-conn 1-0-3: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 1: task stopped: connection-0
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 0: task stopped: connection-1
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::connection] server-conn 0-0-3: process error: CoreHttp(Io(Kind(UnexpectedEof)))
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 0: task stopped: connection-0
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 1: task stopped: keep_alives
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 0: task stopped: keep_alives
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 0: task stopped: req_handle
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 0: task stopped: stream_handle
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 1: task stopped: req_handle
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 0: task stopped: req_accept
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 0: task stopped: stream_accept
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 1: task stopped: stream_handle
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 1: task stopped: req_accept
+[DEBUG] 2026-05-20 17:26:33.032 [pushpin::connmgr::server] server-worker 1: task stopped: stream_accept

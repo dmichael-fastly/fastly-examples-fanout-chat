@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Fastly Compute Build Artifacts
+bin/
+pkg/
+
+# Local Dev Stores & Secrets
+.env*
+*config*.json
+*secrets*.json
+
+# OS Files
+.DS_Store

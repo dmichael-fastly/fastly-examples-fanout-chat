@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FANOUT // ESPORTS CHAT SIMULATOR</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0c;
+            --panel: #16161e;
+            --accent: #00ffaa;
+            --text: #e1e1e6;
+            --muted: #828299;
+            --border: #2f2f3d;
+            --user-a: #ff4757;
+            --user-b: #2e86de;
+            --user-c: #ffa502;
+            --user-d: #2ed573;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Rajdhani', sans-serif;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        header {
+            padding: 1rem 2rem;
+            background: var(--panel);
+            border-bottom: 2px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+        }
+
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+            color: var(--accent);
+            text-transform: uppercase;
+        }
+
+        .live-status {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 700;
+        }
+
+        .badge {
+            background: #ff4757;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+
+        main {
+            flex: 1;
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 1rem;
+            padding: 1rem;
+            overflow: hidden;
+        }
+
+        .stage-area {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            overflow-y: auto;
+            padding-right: 0.5rem;
+        }
+
+        .hero-stage {
+            flex-shrink: 0;
+            width: 100%;
+            max-height: 300px;
+            aspect-ratio: 16/9;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            border: 1px solid var(--border);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .hero-stage::after {
+            content: "LIVE STREAM STAGE";
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: rgba(255,255,255,0.1);
+        }
+
+        .simulator-grid {
+            flex-shrink: 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 400px 400px;
+            gap: 1rem;
+            padding-bottom: 1rem;
+        }
+
+        .client-terminal {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            transition: border-color 0.3s;
+        }
+
+        .client-terminal:focus-within {
+            border-color: var(--accent);
+        }
+
+        .terminal-header {
+            padding: 0.5rem 1rem;
+            background: rgba(255,255,255,0.05);
+            border-bottom: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .user-tag {
+            font-weight: 700;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        .chat-messages {
+            flex: 1;
+            padding: 1rem;
+            overflow-y: auto;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.9rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .message {
+            line-height: 1.4;
+        }
+
+        .message .user { font-weight: 700; margin-right: 0.5rem; }
+
+        .terminal-input {
+            padding: 1rem;
+            border-top: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .input-row {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        input {
+            flex: 1;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        button {
+            background: var(--accent);
+            color: var(--bg);
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            font-weight: 700;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        button:hover {
+            filter: brightness(1.2);
+        }
+
+        .emoji-bar {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .emoji-btn {
+            background: transparent;
+            border: 1px solid var(--border);
+            color: var(--text);
+            padding: 2px 8px;
+            font-size: 1.2rem;
+        }
+
+        .debug-panel {
+            background: var(--panel);
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            border-radius: 8px;
+        }
+
+        .debug-header {
+            padding: 0.5rem 1rem;
+            background: #000;
+            color: var(--accent);
+            font-weight: 700;
+            font-size: 0.8rem;
+            letter-spacing: 1px;
+        }
+
+        #debug-logs {
+            flex: 1;
+            padding: 1rem;
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.8rem;
+            overflow-y: auto;
+            color: #51ff00;
+            background: #050505;
+        }
+
+        .log-entry { margin-bottom: 4px; }
+        .log-time { color: var(--muted); margin-right: 8px; }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--bg); }
+        ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">FASTLY // FANOUT</div>
+        <div class="live-status">
+            <span class="badge">LIVE</span>
+            <span>CHAMPIONSHIP SERIES - FINALS</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="stage-area">
+            <div class="hero-stage"></div>
+            <div class="simulator-grid">
+                <!-- User A -->
+                <div class="client-terminal" id="terminal-A">
+                    <div class="terminal-header">
+                        <span class="user-tag" style="color: var(--user-a)">USER_A</span>
+                        <span class="status-dot">●</span>
+                    </div>
+                    <div class="chat-messages" id="messages-A"></div>
+                    <div class="terminal-input">
+                        <div class="emoji-bar">
+                            <button class="emoji-btn" onclick="addEmoji('A', '🔥')">🔥</button>
+                            <button class="emoji-btn" onclick="addEmoji('A', '🏆')">🏆</button>
+                            <button class="emoji-btn" onclick="addEmoji('A', '😮')">😮</button>
+                            <button class="emoji-btn" onclick="addEmoji('A', '🚀')">🚀</button>
+                        </div>
+                        <div class="input-row">
+                            <input type="text" id="input-A" placeholder="Type message..." onkeypress="handleKey(event, 'A')">
+                            <button onclick="publishMessage('A')">SEND</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- User B -->
+                <div class="client-terminal" id="terminal-B">
+                    <div class="terminal-header">
+                        <span class="user-tag" style="color: var(--user-b)">USER_B</span>
+                        <span class="status-dot">●</span>
+                    </div>
+                    <div class="chat-messages" id="messages-B"></div>
+                    <div class="terminal-input">
+                        <div class="emoji-bar">
+                            <button class="emoji-btn" onclick="addEmoji('B', '🔥')">🔥</button>
+                            <button class="emoji-btn" onclick="addEmoji('B', '🏆')">🏆</button>
+                            <button class="emoji-btn" onclick="addEmoji('B', '😮')">😮</button>
+                            <button class="emoji-btn" onclick="addEmoji('B', '🚀')">🚀</button>
+                        </div>
+                        <div class="input-row">
+                            <input type="text" id="input-B" placeholder="Type message..." onkeypress="handleKey(event, 'B')">
+                            <button onclick="publishMessage('B')">SEND</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- User C -->
+                <div class="client-terminal" id="terminal-C">
+                    <div class="terminal-header">
+                        <span class="user-tag" style="color: var(--user-c)">USER_C</span>
+                        <span class="status-dot">●</span>
+                    </div>
+                    <div class="chat-messages" id="messages-C"></div>
+                    <div class="terminal-input">
+                        <div class="emoji-bar">
+                            <button class="emoji-btn" onclick="addEmoji('C', '🔥')">🔥</button>
+                            <button class="emoji-btn" onclick="addEmoji('C', '🏆')">🏆</button>
+                            <button class="emoji-btn" onclick="addEmoji('C', '😮')">😮</button>
+                            <button class="emoji-btn" onclick="addEmoji('C', '🚀')">🚀</button>
+                        </div>
+                        <div class="input-row">
+                            <input type="text" id="input-C" placeholder="Type message..." onkeypress="handleKey(event, 'C')">
+                            <button onclick="publishMessage('C')">SEND</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- User D -->
+                <div class="client-terminal" id="terminal-D">
+                    <div class="terminal-header">
+                        <span class="user-tag" style="color: var(--user-d)">USER_D</span>
+                        <span class="status-dot">●</span>
+                    </div>
+                    <div class="chat-messages" id="messages-D"></div>
+                    <div class="terminal-input">
+                        <div class="emoji-bar">
+                            <button class="emoji-btn" onclick="addEmoji('D', '🔥')">🔥</button>
+                            <button class="emoji-btn" onclick="addEmoji('D', '🏆')">🏆</button>
+                            <button class="emoji-btn" onclick="addEmoji('D', '😮')">😮</button>
+                            <button class="emoji-btn" onclick="addEmoji('D', '🚀')">🚀</button>
+                        </div>
+                        <div class="input-row">
+                            <input type="text" id="input-D" placeholder="Type message..." onkeypress="handleKey(event, 'D')">
+                            <button onclick="publishMessage('D')">SEND</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="debug-panel">
+            <div class="debug-header">ENGINE ROOM // SYSTEM_LOGS</div>
+            <div id="debug-logs"></div>
+        </div>
+    </main>
+
+    <script>
+        const users = ['A', 'B', 'C', 'D'];
+        const userColors = { 'A': 'var(--user-a)', 'B': 'var(--user-b)', 'C': 'var(--user-c)', 'D': 'var(--user-d)' };
+        const CHANNEL = 'esports-1';
+
+        function log(msg) {
+            const logs = document.getElementById('debug-logs');
+            const entry = document.createElement('div');
+            entry.className = 'log-entry';
+            const time = new Date().toLocaleTimeString('en-US', { hour12: false, hour: '2-digit', minute: '2-digit', second: '2-digit' });
+            entry.innerHTML = `<span class="log-time">[${time}]</span> ${msg}`;
+            logs.appendChild(entry);
+            logs.scrollTop = logs.scrollHeight;
+            console.log(`[DEBUG] ${msg}`);
+        }
+
+        function initConnections() {
+            users.forEach(u => {
+                log(`User ${u} connecting to /stream?channel=${CHANNEL}...`);
+                const es = new EventSource(`/stream?channel=${CHANNEL}`);
+                
+                es.onopen = () => {
+                    log(`User ${u} connection established (Handshake verified)`);
+                };
+
+                es.onmessage = (event) => {
+                    const data = JSON.parse(event.data);
+                    log(`Message received on /stream for User ${u}: [${data.user}] ${data.text}`);
+                    appendMessage(u, data.user, data.text);
+                };
+
+                es.onerror = (err) => {
+                    log(`User ${u} connection error. Check Fanout config.`);
+                };
+            });
+        }
+
+        function appendMessage(terminalId, user, text) {
+            const container = document.getElementById(`messages-${terminalId}`);
+            const div = document.createElement('div');
+            div.className = 'message';
+            const color = userColors[user] || 'var(--accent)';
+            div.innerHTML = `<span class="user" style="color: ${color}">${user}:</span> ${text}`;
+            container.appendChild(div);
+            container.scrollTop = container.scrollHeight;
+        }
+
+        async function publishMessage(u) {
+            const input = document.getElementById(`input-${u}`);
+            const text = input.value.trim();
+            if (!text) return;
+
+            input.value = '';
+            log(`Publishing message from User ${u}: "${text}"`);
+
+            try {
+                const res = await fetch('/publish', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ channel: CHANNEL, user: u, text: text })
+                });
+
+                if (res.ok) {
+                    log(`Message from User ${u} successfully published to Fanout.`);
+                } else {
+                    log(`Error publishing from User ${u}: ${res.status} ${res.statusText}`);
+                }
+            } catch (e) {
+                log(`Network error publishing from User ${u}: ${e.message}`);
+            }
+        }
+
+        function handleKey(e, u) {
+            if (e.key === 'Enter') publishMessage(u);
+        }
+
+        function addEmoji(u, emoji) {
+            const input = document.getElementById(`input-${u}`);
+            input.value += emoji;
+            input.focus();
+        }
+
+        // Initialize
+        window.addEventListener('load', () => {
+            log('Initializing Chat Simulator...');
+            initConnections();
+        });
+    </script>
+</body>
+</html>
