@@ -12,3 +12,6 @@ pkg/
 
 # OS Files
 .DS_Store
+
+# Logs
+pushpin-logs/
